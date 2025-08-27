@@ -1,0 +1,1277 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/leonardo/ontologies/2025/giochi"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/leonardo/ontologies/2025/giochi">
+    <Prefix name="" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <Literal>Game Ontology (ICON project)</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#Action"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ActionGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Adventure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Breve"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Casual"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CheapGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CoOp"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Durata"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Education"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExpensiveGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Genere"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Indie"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#IndieGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LongGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Lunga"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Media"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MediumGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MidPriceGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Modalita"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MultiPlayer"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Online"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Periodo"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Pre2000"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Publisher"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Puzzle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RPG"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Racing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RecentGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Recente"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ShortGame"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Simulation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SinglePlayer"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Sports"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Strategy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Tra2000_2010"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Videogioco"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ha_prezzo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDuration"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasGenre"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasMode"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPeriod"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPublisher"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasAchievements"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasNegativeRatings"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasPositiveRatings"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasPrice"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasReleaseYear"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasTitle"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Action"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Breve"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CoOp"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CounterStrike"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HalfLife"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HalfLife2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Lunga"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Lungo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Medio"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MultiPlayer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Multiplayer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Nintendo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Online"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Portal"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Pre2000"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Puzzle"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Simulation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SinglePlayer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Sony"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ubisoft"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Valve"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="xsd:maxInclusive"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="xsd:minExclusive"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="xsd:minInclusive"/>
+    </Declaration>
+    <Declaration>
+        <Datatype IRI="#CheapPrice"/>
+    </Declaration>
+    <Declaration>
+        <Datatype IRI="#ExpensivePrice"/>
+    </Declaration>
+    <Declaration>
+        <Datatype IRI="#MidPrice"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:gYear"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#ActionGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasGenre"/>
+                <Class IRI="#Action"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#CheapGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#hasPrice"/>
+                <Datatype IRI="#CheapPrice"/>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#ExpensiveGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#hasPrice"/>
+                <Datatype IRI="#ExpensivePrice"/>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#IndieGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasGenre"/>
+                <Class IRI="#Indie"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#LongGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasDuration"/>
+                <Class IRI="#Lunga"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#MediumGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasDuration"/>
+                <Class IRI="#Media"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#MidPriceGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#hasPrice"/>
+                <Datatype IRI="#MidPrice"/>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#RecentGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasPeriod"/>
+                <Class IRI="#Recente"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#ShortGame"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Videogioco"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#hasDuration"/>
+                <Class IRI="#Breve"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#Action"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Adventure"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Breve"/>
+        <Class IRI="#Durata"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Casual"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CoOp"/>
+        <Class IRI="#Modalita"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Education"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Indie"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Lunga"/>
+        <Class IRI="#Durata"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Media"/>
+        <Class IRI="#Durata"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MultiPlayer"/>
+        <Class IRI="#Modalita"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Online"/>
+        <Class IRI="#Modalita"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Pre2000"/>
+        <Class IRI="#Periodo"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Puzzle"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RPG"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Racing"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Recente"/>
+        <Class IRI="#Periodo"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Simulation"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SinglePlayer"/>
+        <Class IRI="#Modalita"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Sports"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Strategy"/>
+        <Class IRI="#Genere"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Tra2000_2010"/>
+        <Class IRI="#Periodo"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Action"/>
+        <Class IRI="#Adventure"/>
+        <Class IRI="#Casual"/>
+        <Class IRI="#Education"/>
+        <Class IRI="#Indie"/>
+        <Class IRI="#Puzzle"/>
+        <Class IRI="#RPG"/>
+        <Class IRI="#Racing"/>
+        <Class IRI="#Simulation"/>
+        <Class IRI="#Sports"/>
+        <Class IRI="#Strategy"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Breve"/>
+        <Class IRI="#Lunga"/>
+        <Class IRI="#Media"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CoOp"/>
+        <Class IRI="#MultiPlayer"/>
+        <Class IRI="#Online"/>
+        <Class IRI="#SinglePlayer"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Pre2000"/>
+        <Class IRI="#Recente"/>
+        <Class IRI="#Tra2000_2010"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Durata"/>
+        <NamedIndividual IRI="#Breve"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Modalita"/>
+        <NamedIndividual IRI="#CoOp"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Videogioco"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Videogioco"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Videogioco"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Videogioco"/>
+        <NamedIndividual IRI="#HalfLife"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Videogioco"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Durata"/>
+        <NamedIndividual IRI="#Lungo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Durata"/>
+        <NamedIndividual IRI="#Medio"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Modalita"/>
+        <NamedIndividual IRI="#Multiplayer"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Publisher"/>
+        <NamedIndividual IRI="#Nintendo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Modalita"/>
+        <NamedIndividual IRI="#Online"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Videogioco"/>
+        <NamedIndividual IRI="#Portal"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Publisher"/>
+        <NamedIndividual IRI="#Sony"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Videogioco"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Publisher"/>
+        <NamedIndividual IRI="#Ubisoft"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Publisher"/>
+        <NamedIndividual IRI="#Valve"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasDuration"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <NamedIndividual IRI="#Breve"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGenre"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <NamedIndividual IRI="#Action"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMode"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <NamedIndividual IRI="#MultiPlayer"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPublisher"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <NamedIndividual IRI="#Nintendo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasDuration"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <NamedIndividual IRI="#Lunga"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGenre"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <NamedIndividual IRI="#Action"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMode"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <NamedIndividual IRI="#MultiPlayer"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPublisher"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <NamedIndividual IRI="#Sony"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasDuration"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <NamedIndividual IRI="#Breve"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGenre"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <NamedIndividual IRI="#Simulation"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMode"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <NamedIndividual IRI="#SinglePlayer"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPublisher"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <NamedIndividual IRI="#Sony"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasDuration"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <NamedIndividual IRI="#Lunga"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGenre"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <NamedIndividual IRI="#Action"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPeriod"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <NamedIndividual IRI="#Pre2000"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPublisher"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <NamedIndividual IRI="#Valve"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasDuration"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <NamedIndividual IRI="#Breve"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGenre"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <NamedIndividual IRI="#Action"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMode"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <NamedIndividual IRI="#SinglePlayer"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGenre"/>
+        <NamedIndividual IRI="#Portal"/>
+        <NamedIndividual IRI="#Puzzle"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMode"/>
+        <NamedIndividual IRI="#Portal"/>
+        <NamedIndividual IRI="#SinglePlayer"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasDuration"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <NamedIndividual IRI="#Breve"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGenre"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <NamedIndividual IRI="#Action"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasMode"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <NamedIndividual IRI="#MultiPlayer"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">17612</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3339</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">124534</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPrice"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">7.19</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTitle"/>
+        <NamedIndividual IRI="#CounterStrike"/>
+        <Literal>Counter-Strike</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">187</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">398</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3416</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPrice"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTitle"/>
+        <NamedIndividual IRI="#DayOfDefeat"/>
+        <Literal>Day of Defeat</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">1800</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">500000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPrice"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">19.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2012</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTitle"/>
+        <NamedIndividual IRI="#EuroTruckSimulator2"/>
+        <Literal>Euro Truck Simulator 2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAchievements"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">800</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">120000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPrice"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">7.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#int">2000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTitle"/>
+        <NamedIndividual IRI="#HalfLife"/>
+        <Literal>Half-Life</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">1200</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">150000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPrice"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8.19</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2004</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTitle"/>
+        <NamedIndividual IRI="#HalfLife2"/>
+        <Literal>Half-Life 2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <NamedIndividual IRI="#Portal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">500</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <NamedIndividual IRI="#Portal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">7000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <NamedIndividual IRI="#Portal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">200000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPrice"/>
+        <NamedIndividual IRI="#Portal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8.19</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <NamedIndividual IRI="#Portal"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2007</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTitle"/>
+        <NamedIndividual IRI="#Portal"/>
+        <Literal>Portal</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">277</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">633</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3318</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasPrice"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.99</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">1999</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasTitle"/>
+        <NamedIndividual IRI="#TeamFortressClassic"/>
+        <Literal>Team Fortress Classic</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#ha_prezzo"/>
+        <Class IRI="#Videogioco"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasDuration"/>
+        <Class IRI="#Videogioco"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasGenre"/>
+        <Class IRI="#Videogioco"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasMode"/>
+        <Class IRI="#Videogioco"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPeriod"/>
+        <Class IRI="#Videogioco"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPublisher"/>
+        <Class IRI="#Videogioco"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#ha_prezzo"/>
+        <DataSomeValuesFrom>
+            <DataProperty IRI="#hasPrice"/>
+            <Datatype abbreviatedIRI="xsd:decimal"/>
+        </DataSomeValuesFrom>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasDuration"/>
+        <Class IRI="#Durata"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasGenre"/>
+        <Class IRI="#Genere"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasMode"/>
+        <Class IRI="#Modalita"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPeriod"/>
+        <Class IRI="#Periodo"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPublisher"/>
+        <Class IRI="#Publisher"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasAchievements"/>
+        <Class IRI="#Videogioco"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <Class IRI="#Videogioco"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <Class IRI="#Videogioco"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <Class IRI="#Videogioco"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasPrice"/>
+        <Class IRI="#Videogioco"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <Class IRI="#Videogioco"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasTitle"/>
+        <Class IRI="#Videogioco"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasAchievements"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasAvgPlaytime"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasNegativeRatings"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasPositiveRatings"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasPrice"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasReleaseYear"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasTitle"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Action</IRI>
+        <Literal>Action</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ActionGame</IRI>
+        <Literal>Videogioco d&apos;azione</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Adventure</IRI>
+        <Literal>Adventure</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Breve</IRI>
+        <Literal>Breve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Casual</IRI>
+        <Literal>Casual</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CheapGame</IRI>
+        <Literal>Gioco economico</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CoOp</IRI>
+        <Literal>Co-op</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#hasPublisher"/>
+        <IRI>#CounterStrike</IRI>
+        <Literal>Valve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#hasPublisher"/>
+        <IRI>#DayOfDefeat</IRI>
+        <Literal>Valve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Durata</IRI>
+        <Literal>Durata</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Education</IRI>
+        <Literal>Education</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#hasPublisher"/>
+        <IRI>#EuroTruckSimulator2</IRI>
+        <Literal>SCS Software</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ExpensiveGame</IRI>
+        <Literal>Gioco costoso</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Genere</IRI>
+        <Literal>Genere</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#hasPublisher"/>
+        <IRI>#HalfLife2</IRI>
+        <Literal>Valve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Indie</IRI>
+        <Literal>Indie</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#IndieGame</IRI>
+        <Literal>Videogioco indie</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#LongGame</IRI>
+        <Literal>Videogioco lungo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Lunga</IRI>
+        <Literal>Lunga</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Media</IRI>
+        <Literal>Media</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MediumGame</IRI>
+        <Literal>Videogioco medio</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MidPriceGame</IRI>
+        <Literal>Gioco prezzo medio</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Modalita</IRI>
+        <Literal>Modalità</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MultiPlayer</IRI>
+        <Literal>Multi-player</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Online</IRI>
+        <Literal>Online</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Periodo</IRI>
+        <Literal>Periodo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#hasPublisher"/>
+        <IRI>#Portal</IRI>
+        <Literal>Valve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Pre2000</IRI>
+        <Literal>Pre 2000</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Publisher</IRI>
+        <Literal>Editore</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Puzzle</IRI>
+        <Literal>Puzzle</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RPG</IRI>
+        <Literal>RPG</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Racing</IRI>
+        <Literal>Racing</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RecentGame</IRI>
+        <Literal>Videogioco recente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Recente</IRI>
+        <Literal>Recente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ShortGame</IRI>
+        <Literal>Videogioco breve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Simulation</IRI>
+        <Literal>Simulation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SinglePlayer</IRI>
+        <Literal>Single-player</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Sports</IRI>
+        <Literal>Sports</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Strategy</IRI>
+        <Literal>Strategy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#hasPublisher"/>
+        <IRI>#TeamFortressClassic</IRI>
+        <Literal>Valve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Tra2000_2010</IRI>
+        <Literal>Tra 2000 e 2010</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Valve</IRI>
+        <Literal>Valve</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Videogioco</IRI>
+        <Literal>Videogioco</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ha_prezzo</IRI>
+        <Literal>haPrezzo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasAchievements</IRI>
+        <Literal>achievement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasAvgPlaytime</IRI>
+        <Literal>tempo medio (minuti)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasDuration</IRI>
+        <Literal>haDurata</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasGenre</IRI>
+        <Literal>haGenere</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasMode</IRI>
+        <Literal>haModalità</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasNegativeRatings</IRI>
+        <Literal>recensioniNegative</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasPeriod</IRI>
+        <Literal>haPeriodo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasPositiveRatings</IRI>
+        <Literal>recensioniPositive</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasPrice</IRI>
+        <Literal>valore</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasPublisher</IRI>
+        <Literal>haEditore</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasReleaseYear</IRI>
+        <Literal>anno di uscita</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasTitle</IRI>
+        <Literal>titolo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="xsd:maxInclusive"/>
+        <AnonymousIndividual nodeID="_:genid2147483652"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">9.99</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="xsd:minInclusive"/>
+        <AnonymousIndividual nodeID="_:genid2147483653"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">9.99</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="xsd:minExclusive"/>
+        <AnonymousIndividual nodeID="_:genid2147483654"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">39.99</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="xsd:maxInclusive"/>
+        <AnonymousIndividual nodeID="_:genid2147483655"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">39.99</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
